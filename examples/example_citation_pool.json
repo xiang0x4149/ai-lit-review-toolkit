@@ -1,0 +1,79 @@
+[
+  {
+    "id": "smith-2022-greenspace-depression",
+    "type": "article-journal",
+    "DOI": "10.1016/j.envres.2022.001234",
+    "title": "Urban greenspace exposure and depression risk: A longitudinal cohort study",
+    "author": [
+      {"family": "Smith", "given": "Rebecca"},
+      {"family": "Johnson", "given": "Mark"}
+    ],
+    "issued": {"date-parts": [[2022, 6]]},
+    "container-title": "Environmental Research",
+    "volume": "210",
+    "page": "112-123"
+  },
+  {
+    "id": "chen-2023-park-anxiety",
+    "type": "article-journal",
+    "DOI": "10.1088/envhealth.2023.005678",
+    "title": "Park proximity and anxiety symptoms: Evidence from 30 Chinese cities",
+    "author": [
+      {"family": "Chen", "given": "Li"},
+      {"family": "Wang", "given": "Fang"},
+      {"family": "Liu", "given": "Jie"}
+    ],
+    "issued": {"date-parts": [[2023, 9]]},
+    "container-title": "Environmental Health Perspectives",
+    "volume": "131",
+    "issue": "9",
+    "page": "e097001"
+  },
+  {
+    "id": "mueller-2021-ndvi-meta",
+    "type": "article-journal",
+    "DOI": "10.1016/j.healthplace.2021.009012",
+    "title": "Greenness and mental health: A systematic review and meta-analysis of NDVI-based studies",
+    "author": [
+      {"family": "Mueller", "given": "Anna"},
+      {"family": "Garcia", "given": "Carlos"},
+      {"family": "Kim", "given": "Soo-Young"}
+    ],
+    "issued": {"date-parts": [[2021, 3]]},
+    "container-title": "Health & Place",
+    "volume": "68",
+    "page": "102-115",
+    "value_note_file": "value_notes/doi_10.1016_j.healthplace.2021.009012.json"
+  },
+  {
+    "id": "zhang-2024-community-garden",
+    "type": "article-journal",
+    "DOI": "10.3969/j.issn.1001-5914.2024.03.015",
+    "title": "社区花园参与对老年居民心理健康的影响研究",
+    "author": [
+      {"family": "张", "given": "明华"},
+      {"family": "李", "given": "芳"}
+    ],
+    "issued": {"date-parts": [[2024, 3]]},
+    "container-title": "中国园林",
+    "volume": "40",
+    "issue": "3",
+    "page": "89-95"
+  },
+  {
+    "id": "liu-2023-green-intervention",
+    "type": "article-journal",
+    "DOI": "10.3760/cma.j.cn112150-20230415-00312",
+    "title": "城市绿地暴露干预对居民抑郁症状的随机对照试验",
+    "author": [
+      {"family": "刘", "given": "小燕"},
+      {"family": "赵", "given": "伟"},
+      {"family": "王", "given": "建国"}
+    ],
+    "issued": {"date-parts": [[2023, 8]]},
+    "container-title": "中华流行病学杂志",
+    "volume": "44",
+    "issue": "8",
+    "page": "1234-1241"
+  }
+]
